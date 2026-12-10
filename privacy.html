@@ -32,9 +32,11 @@
 
   <h2>Who else sees it</h2>
   <p>No one. The data isn't sold, rented or shared, and it isn't used for advertising. If the owner turns on the
-  app's AI features, the text of job-related emails can be sent to Anthropic's Claude, using the owner's own
-  Claude login or API key, so that it can recognise the email and pull out the company, role and dates. This is only used
-  to provide those features to the owner; it isn't used to train AI models.</p>
+  app's AI features, the text of job-related emails can be sent to an AI service so that it can recognise the email
+  and pull out the company, role and dates. That service is Anthropic's Claude, using the owner's own Claude login or
+  API key, or, when Claude can't answer, a free backup the owner has set up: Groq or Cloudflare Workers AI, and
+  OpenRouter only if the owner turns it on, sent only to providers that don't train on it. The text is sent only to
+  provide those features, and none of these services uses it to train AI models.</p>
   <p>Job Tracker's use and transfer of information received from Google APIs adheres to the
   <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data
   Policy</a>, including the Limited Use requirements.</p>
